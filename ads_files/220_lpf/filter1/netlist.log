@@ -1,0 +1,32 @@
+; Top Design: "filter1_lib:filter_1a:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="filter1_lib:filter_1a:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+#uselib "ckt" , "INDQ_Z"
+INDQ_Z:L1  V_in N__5 L=49.39 nH tune{ 24.695 nH to 74.08500000000001 nH by 4.939 nH } Q=10000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
+#uselib "ckt" , "INDQ_Z"
+INDQ_Z:L2  N__5 N__2 L=60.56 nH Q=1000000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
+#uselib "ckt" , "INDQ_Z"
+INDQ_Z:L3  N__2 N__4 L=59.24 nH Q=10000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
+#uselib "ckt" , "INDQ_Z"
+INDQ_Z:L4  N__4 V_out L=26.24 nH Q=100000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
+C:C4  N__4 0 C=19.75 pF 
+C:C3  N__2 0 C=24.22 pF 
+C:C2  N__5 0 C=23.7 pF 
+Port:Term2  V_out 0 Num=2 Z=50 Ohm Noise=yes 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=10 MHz Stop=500 MHz Lin=500 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:PORT4  V_in 0 Num=1 Z=50 Ohm Pac=1.5 kW Freq=220 MHz Noise=yes 
+C:C1  V_in 0 C=10.5 pF 

@@ -1,0 +1,24 @@
+
+hpeesofsim (*) 650.shp Jul 29 2026, MINT version 5
+    (64-bit linux built: Wed Jul 29, 2026 11:14:46 +0000)
+
+***** Simulation started at Tue, Nov 10 2026 19:46:27 -0500
+      Running on host: "framework"
+      In Directory: "/home/yhawaz/work/220_lpf/filter1/data"
+      User: "yhawaz", Process ID: 243286
+
+
+SP SP1[1] <filter1_lib:filter_1a:schematic>   freq=(10 MHz->500 MHz)
+
+
+Resource usage:
+    Total CPU time            =     0.69 seconds.
+    Simulation stopwatch time =     0.09 seconds.
+    Total stopwatch time      =     0.59 seconds.
+
+    Memory used:  187 MBytes
+
+    Max threads used:  23
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+
