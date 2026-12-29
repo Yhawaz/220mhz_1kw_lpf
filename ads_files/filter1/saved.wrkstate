@@ -1,9 +1,8 @@
 <!DOCTYPE SaveWorkspaceState>
 <SaveWorkspaceState>
     <Windows>
-        <Schematic cell="filter_1a" geom="1,0,2,753,83,687,891,1440,960" height="891" lib="filter1_lib" view="schematic" width="1373" x1="67" y1="32"/>
         <Schematic cell="filter_1_real" geom="1,0,2,773,100,687,891,1440,960" height="891" lib="filter1_lib" view="schematic" width="1373" x1="67" y1="32"/>
-        <DDS name="filter_1a.dds"/>
+        <DDS name="/home/yhawaz/work/220mhz_1kw_lpf/ads_files/220_lpf/filter1/filter_1a.dds"/>
     </Windows>
     <MainWindowTab tab="1"/>
 </SaveWorkspaceState>
