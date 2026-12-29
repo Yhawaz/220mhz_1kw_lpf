@@ -1,3 +1,4 @@
+import math
 #im bored on winterbreak lets write these from scratch #yay
 
 #equations liek
@@ -13,20 +14,25 @@ def find_cap_size(cap):
     #this returns in m
     return (cap*d)/(dk*e_0)
 
-#spits out in mm^2(mm^2 so the scaling by the 10e3 gets squared)
 ##all cur caps
 caps=[10.5e-12,23.7e-12,24.22e-12,19.75e-12]
-for i in range(len(caps)):
-    cap_area_mm=find_cap_size(caps[i])*1e6 #turns m^2 into mm^2
-    cap_area_cm=find_cap_size(caps[i])*1e4 #turns m^2 into mm^2
-    cap_val=1+i
-    #print("cap",cap_val,"val in mm^2",cap_area_mm)
-    print("cap",cap_val,"val in cm^2",cap_area_cm)
+
+def find_sizes():
+    for i in range(len(caps)):
+        cap_area_mm=find_cap_size(caps[i])*1e6 #turns m^2 into mm^2
+        cap_area_cm=find_cap_size(caps[i])*1e4 #turns m^2 into mm^2
+        #print("cap",i+1,"val in mm^2",cap_area_mm)
+        print("cap",i+1,"val in cm^2",cap_area_cm)
 
 #esr time!
+loss_factor=.0013 #@10ghz but whatever dude
+#equation here is like tan(loss_factor)/(2pi*f*C)
 
-    
+f=225e6#(225 mhz)
+def find_esrs():
+    for i in range(len(caps)):
+        cap_esr=math.tan(loss_factor)/(2*math.pi*f*caps[i])
+        print("cap",i+1,"esr",cap_esr)
 
-
-
-    
+#find_sizes() 
+find_esrs()
