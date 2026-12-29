@@ -2,23 +2,23 @@
 hpeesofsim (*) 650.shp Jul 29 2026, MINT version 5
     (64-bit linux built: Wed Jul 29, 2026 11:14:46 +0000)
 
-***** Simulation started at Fri, Nov 06 2026 22:27:11 -0500
+***** Simulation started at Mon, Dec 28 2026 21:07:49 -0500
       Running on host: "framework"
-      In Directory: "/home/yhawaz/work/220_lpf/filter1/data"
-      User: "yhawaz", Process ID: 124468
+      In Directory: "/home/yhawaz/work/220mhz_1kw_lpf/ads_files/filter1/data"
+      User: "yhawaz", Process ID: 58155
 
 
 AC AC1[1] <filter1_lib:filter_1_real:schematic>   freq=(150 MHz->300 MHz)
 
 
 Resource usage:
-    Total CPU time            =     0.71 seconds.
+    Total CPU time            =     0.47 seconds.
     Simulation stopwatch time =     0.04 seconds.
-    Total stopwatch time      =     0.45 seconds.
+    Total stopwatch time      =     0.42 seconds.
 
-    Memory used:  174 MBytes
+    Memory used:  173 MBytes
 
-    Max threads used:  24
+    Max threads used:  23
         (NOTE: max threads includes very-low-CPU-usage support threads,
          as well as high-CPU-usage computational threads.)
 

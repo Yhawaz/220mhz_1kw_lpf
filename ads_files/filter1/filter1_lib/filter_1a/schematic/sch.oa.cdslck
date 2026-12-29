@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      yhawaz
 HostName                       framework
-ProcessIdentifier              53526
-ProcessCreationTime_UTC        1798509356
-ProcessCreationTime_Readable   Mon 28 Dec 2026 08:55:56 PM EST EST
+ProcessIdentifier              96270
+ProcessCreationTime_UTC        1798518003
+ProcessCreationTime_Readable   Mon 28 Dec 2026 11:20:03 PM EST EST
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
-FilePathUsedToEditLock         /home/yhawaz/work/220mhz_1kw_lpf/ads_files/220_lpf/filter1/filter1_lib/filter_1a/schematic/sch.oa.cdslck
-TimeEditLocked                 Mon 28 Dec 2026 08:56:16 PM EST EST
+FilePathUsedToEditLock         /home/yhawaz/work/220mhz_1kw_lpf/ads_files/filter1/filter1_lib/filter_1a/schematic/sch.oa.cdslck
+TimeEditLocked                 Mon 28 Dec 2026 11:20:32 PM EST EST
