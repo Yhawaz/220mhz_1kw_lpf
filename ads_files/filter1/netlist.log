@@ -1,25 +1,22 @@
-; Top Design: "filter1_lib:filter_1_real:schematic"
+; Top Design: "filter1_lib:filter_1_6002:schematic"
 ; Netlisted using Hierarchy Policy: "Standard"
 
-Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="filter1_lib:filter_1_real:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
-#uselib "ckt" , "INDQ_Z"
-INDQ_Z:L1  V_in N__5 L=49.39 nH tune{ 24.695 nH to 74.08500000000001 nH by 4.939 nH } Q=10000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
-#uselib "ckt" , "INDQ_Z"
-INDQ_Z:L2  N__5 N__2 L=60.56 nH Q=1000000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
-#uselib "ckt" , "INDQ_Z"
-INDQ_Z:L3  N__2 N__9 L=59.24 nH Q=10000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
-#uselib "ckt" , "INDQ_Z"
-INDQ_Z:L4  N__9 V_out L=26.24 nH Q=100000 F=100.0 MHz Mode=1 Rdc=0.0 Ohm 
-C:C3  N__2 0 C=10 pF 
-C:C4  N__9 0 C=10 pF 
-C:C7  N__5 0 C=10 pF 
-C:C6  N__2 0 C=10 pF 
-C:C5  N__9 0 C=10 pF 
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="filter1_lib:filter_1_6002:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+L:L4  N__10 V_out L=26.24 nH R=.065 Ohm Noise=yes  
+L:L3  N__2 N__10 L=59.29 nH R=.089 Ohm Noise=yes  
+L:L2  N__6 N__2 L=60.56 nH R=.209 Ohm Noise=yes  
+L:L1  V_in N__6 L=49.39 nH R=.065 Ohm Noise=yes  
+C:C4  N__10 N__9 C=19.75 pF 
+C:C3  N__2 N__5 C=24.22 pF 
+C:C2  N__6 N__0 C=23.7 pF 
+R:R2  N__0 0 R=.038 Ohm Noise=yes 
+R:R1  N__1 0 R=.0875 Ohm Noise=yes 
 Port:Term2  V_out 0 Num=2 Z=50 Ohm Noise=yes 
+R:R3  N__5 0 R=.0379 Ohm Noise=yes 
 AC:AC1 CalcNoise=no SortNoise=0 IncludePortNoise=yes BandwidthForNoise=1 Hz FreqConversion=no UseFiniteDiff=no StatusLevel=2 OutputBudgetIV=no DevOpPtLevel=0 \
 SweepVar="freq" SweepPlan="AC1_stim" OutputPlan="AC1_Output" 
 
-SweepPlan: AC1_stim Start=150 MHz Stop=300 MHz Lin=400 
+SweepPlan: AC1_stim Start=215 MHz Stop=240 MHz Step=.25 MHz 
 
 OutputPlan:AC1_Output \
       Type="Output" \
@@ -40,5 +37,5 @@ OutputPlan:AC1_Output \
       DeviceVoltageDeviceType="All"
 
 Port:PORT4  V_in 0 Num=1 Z=50 Ohm Pac=1.5 kW Freq=220 MHz Noise=yes 
-C:C1  V_in 0 C=10 pF 
-C:C8  N__5 0 C=10 pF 
+C:C1  V_in N__1 C=10.5 pF 
+R:R4  N__9 0 R=.0465 Ohm Noise=yes 

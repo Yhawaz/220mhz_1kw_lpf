@@ -35,11 +35,20 @@ def find_esrs(loss_factor):
         print("cap",i+1,"esr",cap_esr)
 
 #rt durroid 6035htc
-dk=3.6
-d=1.524e-3 #mm mili is 10^-3 right?
+#dk=3.6
+#d=1.524e-3 #mm mili is 10^-3 right?
+#loss_factor=.0013
+
+#rt duroid 6002
+dk=2.94
+d=.762e-3 #mm mili is 10^-3 right?
 loss_factor=.0013
+
+#rt duroid 6101
+#dk=10.2
+#d=.762e-3 #mm mili is 10^-3 right?
+#loss_factor=.0025
 
 find_sizes(dk,d) 
 find_esrs(loss_factor)
 
-#rt durroid 6010.2
